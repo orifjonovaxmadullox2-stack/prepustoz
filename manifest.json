@@ -1,0 +1,33 @@
+{
+  "name": "PrepUstoz — Jonli AI Speaking",
+  "short_name": "PrepUstoz",
+  "description": "Bepul AI Speaking murabbiy: 3 xil emotsiya (Jahldor, Samimiy, Kinoyali), qiz bola ovozi va shaxsiy 3/6 oylik reja.",
+  "lang": "uz",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFF7EE",
+  "theme_color": "#EA580C",
+  "categories": ["education", "productivity"],
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
