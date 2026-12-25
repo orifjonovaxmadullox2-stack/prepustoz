@@ -1,4 +1,4 @@
-const CACHE_NAME = 'prepustoz-speaking-v1';
+const CACHE_NAME = 'prepustoz-speaking-v2';
 const ASSETS = [
   './',
   './index.html',
